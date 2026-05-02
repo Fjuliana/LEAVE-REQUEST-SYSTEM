@@ -1,0 +1,25 @@
+/* Admin portal — formal theme */
+:root {
+    --font-sans: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --body-bg: #e6e4eb;
+    --surface: #ffffff;
+    --primary: #3a2f55;
+    --primary-dark: #2a223d;
+    --primary-rgb: 58, 47, 85;
+    --surface-accent: #ebe7f2;
+    --status-approved-border: #b5a6ce;
+    --border-color: #c4bfd4;
+    --text-body: #1f1c26;
+    --text-muted: #524c62;
+    --navbar-bg: #ffffff;
+    --table-header-bg: #3a2f55;
+    --footer-bg: #221c30;
+    --footer-text: #b8b0c9;
+    --footer-text-dim: #857b9a;
+    --input-bg: #f8f7fa;
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.06);
+    --shadow-elevated: 0 4px 14px rgba(15, 23, 42, 0.08);
+}

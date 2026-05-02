@@ -1,0 +1,25 @@
+/* User portal — formal corporate theme */
+:root {
+    --font-sans: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --body-bg: #e8ebef;
+    --surface: #ffffff;
+    --primary: #0f3460;
+    --primary-dark: #0a2545;
+    --primary-rgb: 15, 52, 96;
+    --surface-accent: #e4edf6;
+    --status-approved-border: #8aa9c9;
+    --border-color: #c5ced8;
+    --text-body: #1b2329;
+    --text-muted: #4a5561;
+    --navbar-bg: #ffffff;
+    --table-header-bg: #0f3460;
+    --footer-bg: #1a2330;
+    --footer-text: #aeb8c4;
+    --footer-text-dim: #7d8a99;
+    --input-bg: #f7f9fb;
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.06);
+    --shadow-elevated: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
